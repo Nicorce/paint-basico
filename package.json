@@ -1,0 +1,23 @@
+{
+  "name": "paint-basico",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nicorce/paint-basico.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nicorce/paint-basico/issues"
+  },
+  "homepage": "https://github.com/Nicorce/paint-basico#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

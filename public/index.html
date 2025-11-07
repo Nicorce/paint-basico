@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App de dibujo | Animal-Go</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>🎨 Dibuja en el lienzo</h1>
+
+    <div class="toolbar">
+        <label>Color: </label>
+        <input type="color" id="colorPicker" value="#000000">
+
+        <label>Tamaño: </label>
+        <input type="range" id="brushSize" min="1" max="20" value="5">
+
+        <button id="clearBtn">🧽 Limpiar</button>
+        <button id="saveBtn">💾 Guardar</button>
+    </div>
+
+    <canvas id="canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
